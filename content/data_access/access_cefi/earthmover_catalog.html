@@ -2,58 +2,55 @@
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="../../../" >
+<html lang="en" data-content_root="../../../" data-theme="light">
 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Navigating the Earthmover Catalog &#8212; CEFI Data Cookbook</title>
+    <title>Accessing datasets &#8212; CEFI Data Cookbook</title>
   
   
   
   <script data-cfasync="false">
-    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "light";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
   </script>
-  <!--
-    this give us a css class that will be invisible only if js is disabled
-  -->
-  <noscript>
-    <style>
-      .pst-js-only { display: none !important; }
-
-    </style>
-  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
 
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/togglebutton.css?v=13237357" />
     <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
 
     <script src="../../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../../_static/doctools.js?v=9a2dae69"></script>
     <script src="../../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../../_static/copybutton.js?v=f281be69"></script>
-    <script src="../../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script src="../../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../../_static/togglebutton.js?v=b8b12719"></script>
+    <script src="../../../_static/togglebutton.js?v=4a39c7ea"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="../../../_static/design-tabs.js?v=f930bc37"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
@@ -61,38 +58,41 @@
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'content/data_access/access_cefi/earthmover_catalog';</script>
-    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="../../../_static/favicon.ico"/>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
-    <link rel="next" title="Accessing CEFI data with Python (Regridded)" href="python_get_cefi.html" />
-    <link rel="prev" title="Finding the Data You Want" href="finding_the_data_you_want.html" />
+    <link rel="next" title="Legacy Access Methods" href="legacy_access_methods.html" />
+    <link rel="prev" title="Interactive data availability matrix" href="finding_the_data_you_want.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="" />
-  
-    
-    <script src="../../../_static/searchtools.js"></script>
-    <script src="../../../_static/language_data.js"></script>
-    <script src="../../../searchindex.js"></script>
-  
   </head>
-  <body data-default-mode="">
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="light">
+
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
-
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
   
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  
-  <dialog id="pst-search-dialog">
-    
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
 <form class="bd-search d-flex align-items-center"
       action="../../../search.html"
       method="get">
@@ -100,66 +100,23 @@
   <input type="search"
          class="form-control"
          name="q"
-         placeholder="Search this book..."
-         aria-label="Search this book..."
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
          autocomplete="off"
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form>
-  </dialog>
+</form></div>
+  </div>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
-<div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
-    <span class="fa-solid fa-bars"></span>
-  </button>
-  
-  
-  <div class="col-lg-9 navbar-header-items">
-    
-    
-    <div class="navbar-header-items__end">
-      
-        <div class="navbar-item navbar-persistent--container">
-          
-
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
- <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-</button>
-        </div>
-      
-      
-    </div>
-    
-  </div>
-  
-  
-    <div class="navbar-persistent--mobile">
-
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
- <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-</button>
-    </div>
-  
-
-  
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
-      <span class="fa-solid fa-outdent"></span>
-    </button>
-  
-</div>
-
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
     </header>
   
 
@@ -168,8 +125,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
-      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+      <div class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -195,80 +151,47 @@
   
     
     
-      
-    
     
     <img src="../../../_static/CEFI_logo_nobg.png" class="logo__image only-light" alt="CEFI Data Cookbook - Home"/>
-    <img src="../../../_static/CEFI_logo_nobg.png" class="logo__image only-dark pst-js-only" alt="CEFI Data Cookbook - Home"/>
+    <script>document.write(`<img src="../../../_static/CEFI_logo_nobg.png" class="logo__image only-dark" alt="CEFI Data Cookbook - Home"/>`);</script>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
- <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-</button></div>
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
-        
-        <ul class="nav bd-sidenav bd-sidenav__home-link">
-            <li class="toctree-l1">
-                <a class="reference internal" href="../../cefi_goal.html">
-                    Changing, Ecosystems, and Fisheries Initiative (CEFI)
-                </a>
-            </li>
-        </ul>
-        <p aria-level="2" class="caption" role="heading"><span class="caption-text">CEFI Data Portal's Goal</span></p>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Dataset Overview</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../../intro.html">CEFI Data Portal</a></li>
-</ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">How to?</span></p>
-<ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference internal" href="../../how_to_use.html">Use the CEFI Cookbook</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../how_to_conda.html">Setup An Analyses Ready Environment</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../../how_to_jupyter.html">Launch A Local JupyterLab</a></li>
-</ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Regional MOM6</span></p>
-<ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../model_doc/what_is_regional_mom6.html">Regional MOM6 introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../../model_doc/model_config/model_grid.html">Regional MOM6 Grid</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../dataset_description/intro.html">Introduction</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../dataset_description/model_components.html">The CEFI Dataset components</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../dataset_description/regions.html">Regions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../dataset_description/experiment_type.html">Experiment types</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../dataset_description/grids.html">Grids</a></li>
 </ul>
 </details></li>
-<li class="toctree-l1"><a class="reference internal" href="../../model_doc/regional_mom6_faq.html">Frequently Ask Questions</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../dataset_description/file_folder_structure.html">Dataset folder and file structure</a></li>
 </ul>
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Data Access</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1 current active has-children"><a class="reference internal" href="../access_cefi.html">CEFI data</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
-<li class="toctree-l2"><a class="reference internal" href="finding_the_data_you_want.html">Finding the Data You Want</a></li>
-<li class="toctree-l2 current active"><a class="current reference internal" href="#">Navigating the Earthmover Catalog</a></li>
-<li class="toctree-l2"><a class="reference internal" href="python_get_cefi.html">Accessing CEFI data with Python (Regridded)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="python_get_cefi_continued.html">Accessing CEFI data with Python (Native Grid)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="r_get_cefi.html">Accessing CEFI data with R</a></li>
-<li class="toctree-l2"><a class="reference internal" href="legacy_access_methods.html">Legacy Access Methods</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../access_cefi.html">Where is the CEFI Data?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="finding_the_data_you_want.html">Interactive data availability matrix</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Accessing datasets</a></li>
+<li class="toctree-l1"><a class="reference internal" href="legacy_access_methods.html">Legacy Access Methods</a></li>
 </ul>
-</details></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../access_erddap.html">ERDDAP Server</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../access_erddap/erddap_interface.html">ERDDAP Server Interface</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../access_erddap/python_interface_griddap.html">Accessing gridded data</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../access_erddap/python_interface_tabledap.html">Accessing table (spreadsheet) data</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../access_erddap/python_get_gliders.html">Batch access (ex: gliders)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../access_erddap/R_erddap.html">Accessing ERDDAP data with R</a></li>
-</ul>
-</details></li>
-<li class="toctree-l1 has-children"><a class="reference internal" href="../access_opendap.html">OPeNDAP Server</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
-<li class="toctree-l2"><a class="reference internal" href="../access_opendap/opendap_interface.html">OPeNDAP Server Interface</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../access_opendap/python_get_cefi.html">Accessing CEFI data with Python</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../access_opendap/r_get_cefi.html">Accessing CEFI data with R</a></li>
-</ul>
-</details></li>
-<li class="toctree-l1"><a class="reference internal" href="../access_polar.html">NOAA PolarWatch</a></li>
-<li class="toctree-l1"><a class="reference internal" href="../data_faq.html">Frequently Ask Questions</a></li>
-</ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">Other Resources</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Examples</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1"><a class="reference external" href="https://ioos.github.io/ioos_code_lab/content/intro.html">The U.S. Integrated Ocean Observing System (IOOS) CodeLab</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_get_cefi.html">Accessing CEFI data with Python (Regridded)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_get_cefi_continued.html">Accessing CEFI data with Python (Native Grid)</a></li>
 </ul>
 
     </div>
@@ -277,14 +200,9 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
-      <div class="sidebar-primary-item">
-<div id="ethical-ad-placement"
-      class="flat"
-      data-ea-publisher="readthedocs"
-      data-ea-type="readthedocs-sidebar"
-      data-ea-manual="true">
-</div></div>
   </div>
+  
+  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -315,53 +233,6 @@
         <div class="header-article-item">
 
 <div class="article-header-buttons">
-
-
-
-
-
-<div class="dropdown dropdown-source-buttons">
-  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
-    <i class="fab fa-github"></i>
-  </button>
-  <ul class="dropdown-menu">
-      
-      
-      
-      <li><a href="https://github.com/NOAA-CEFI-Portal/cefi-cookbook" target="_blank"
-   class="btn btn-sm btn-source-repository-button dropdown-item"
-   title="Source repository"
-   data-bs-placement="left" data-bs-toggle="tooltip"
->
-  
-
-<span class="btn__icon-container">
-  <i class="fab fa-github"></i>
-  </span>
-<span class="btn__text-container">Repository</span>
-</a>
-</li>
-      
-      
-      
-      
-      <li><a href="https://github.com/NOAA-CEFI-Portal/cefi-cookbook/issues/new?title=Issue%20on%20page%20%2Fcontent/data_access/access_cefi/earthmover_catalog.html&body=Your%20issue%20content%20here." target="_blank"
-   class="btn btn-sm btn-source-issues-button dropdown-item"
-   title="Open an issue"
-   data-bs-placement="left" data-bs-toggle="tooltip"
->
-  
-
-<span class="btn__icon-container">
-  <i class="fas fa-lightbulb"></i>
-  </span>
-<span class="btn__text-container">Open issue</span>
-</a>
-</li>
-      
-  </ul>
-</div>
-
 
 
 
@@ -414,7 +285,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  class="btn btn-sm btn-fullscreen-button"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -428,17 +299,25 @@
 
 
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button>
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
 
 
-<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-</button>
-<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -451,7 +330,7 @@
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Navigating the Earthmover Catalog</h1>
+    <h1>Accessing datasets</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -460,10 +339,9 @@
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#python">Python</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#opendap">OPeNDAP</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#read-the-earthmover-catalog-with-python">Read the Earthmover Catalog with Python</a></li>
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#option-1-web-catalog-and-opendap">Option 1: Web catalog and OPeNDAP</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#option-2-arraylake-and-icechunk">Option 2: arraylake and icechunk</a></li>
 </ul>
             </nav>
         </div>
@@ -475,24 +353,68 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="navigating-the-earthmover-catalog">
-<h1>Navigating the Earthmover Catalog<a class="headerlink" href="#navigating-the-earthmover-catalog" title="Link to this heading">#</a></h1>
-<p>When follow one of the links you will land in the catalog for the regional model, experiment type, and grid that contains your selected variable, but you many not immediately see it because the catalog groups all the variables onto one page. That’s actually good news, because when you follow the instructions for accessing the data you will have access to all the variables on that catalog page with only a few lines of code.  Use the menu in the upper right to choose how you want to access the data. For now, if you are an R user, pick the OPeNDAP option.</p>
+  <section id="accessing-datasets">
+<h1>Accessing datasets<a class="headerlink" href="#accessing-datasets" title="Link to this heading">#</a></h1>
+<p>The Earthmover interface offers a few different options to read and manipulate the CEFI data.  Here, we review the options that will likely apply to most CEFI end users.</p>
+<section id="option-1-web-catalog-and-opendap">
+<span id="sec-dataaacess-web-opendap"></span><h2>Option 1: Web catalog and OPeNDAP<a class="headerlink" href="#option-1-web-catalog-and-opendap" title="Link to this heading">#</a></h2>
+<p><strong>Advantages</strong>:</p>
+<ul class="simple">
+<li><p>Compatible with a wide variety of common analysis languages and tools (e.g., R, python, Matlab, ferret, nco, ncview, etc.)</p></li>
+<li><p>Low entry barrier: no extra software or utlity install needed, no Earthmover account needed</p></li>
+</ul>
+<p><strong>Disadvantages</strong>:</p>
+<ul class="simple">
+<li><p>May be less efficient than <a class="reference internal" href="#sec-dataaacess-arraylake"><span class="std std-ref">Option 2: arraylake and icechunk</span></a></p></li>
+<li><p>More cumbersome when developing code that spans multiple datasets, releases, etc. (due to non-systematically-named links)</p></li>
+</ul>
+<p>The first option for access uses the Earthmover web catalog to navigate a dataset, and the OPeNDAP protocol to read the data.</p>
+<p>Catalog pages can be accessed from by browsing the <a class="reference external" href="https://app.earthmover.io/marketplace">Earthmover Marketplace</a>, the <a class="reference external" href="https://app.earthmover.io/marketplace/providers/noaa-cefi">CEFI Earthmover Marketplace home page</a>, or through the <a class="reference external" href="https://viz.pmel.noaa.gov/cefi">interactive availability matrix</a>.</p>
+<p>From the Marketplace, you can choose the simulation of interest, then the spatial and temporal level of interest to arrive at a specific dataset page.  The interactive availability matrix will take you directly to this level.  Some datasets include only a few variables while others include hundreds!  This aggregation of variables is one of the primary advantages of the Earthmover platform, allowing users to access a large swath of data with only a few lines of code.</p>
+<p>In the upper right hand corner of the page is an “Access Data” button.</p>
 <p><img alt="Data access Menu" src="../../../_images/access_data.png" /></p>
-<section id="python">
-<h2>Python<a class="headerlink" href="#python" title="Link to this heading">#</a></h2>
-<p>Choosing the Python will show you code snippets that will allow you to access the data using either zarr or xarray. For most people, <a class="reference external" href="https://docs.xarray.dev/en/stable/user-guide/index.html">xarray</a> is the best option. It has many <a class="reference external" href="https://docs.xarray.dev/en/stable/user-guide/computation.html">high level features for Earth science data analysis</a>.</p>
-<p><img alt="Python code snippets" src="../../../_images/python_snippet.png" /></p>
-</section>
-<section id="opendap">
-<h2>OPeNDAP<a class="headerlink" href="#opendap" title="Link to this heading">#</a></h2>
-<p>Right now the best option for R access is OPeNDAP. Earthmover and the community are developing solutions for R access using the ArrayLake interface as is the standard for Python. Until those solutions are available, OPeNDAP is the best option. On the OPeNDAP data access page pay particular attention to the section showing how to read the data set in R.</p>
+<p>Clicking on the OPeNDAP will provide the specific OPeNDAP address associated with the dataset along with examples of how to use this with a variety of tools.</p>
 <p><img alt="OPeNDAP code snippets" src="../../../_images/opendap_snippets.png" /></p>
-<p>N.B. the OPeNDAP service is set to scale to 0 when not in use. In other words, if no requests are made for a period of time, the service will shut down. The service will automatically restart when a request is made, but there may be a small delay while it starts up. Once it has restarted all subsequent requests will begin returning data almost immediately.</p>
+<p>OPeNDAP addresses can be used by almost any tool designed to read netCDF files, using the same syntax one would use with a local file address.  Once you’ve copied the address for a dataset, you can begin using it alongside your coding language/analysis tool of choice.</p>
+<!-- When follow one of the links you will land in the catalog for the regional model, experiment type, and grid that contains your selected variable, but you many not immediately see it because the catalog groups all the variables onto one page. That's actually good news, because when you follow the instructions for accessing the data you will have access to all the variables on that catalog page with only a few lines of code.  Use the menu in the upper right to choose how you want to access the data. For now, if you are an R user, pick the OPeNDAP option. -->
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The OPeNDAP service is set to scale to 0 when not in use. In other words, if no requests are made for a period of time, the service will shut down. The service will automatically restart when a request is made, but there may be a small delay while it starts up. Once it has restarted all subsequent requests will begin returning data almost immediately.</p>
+</div>
 </section>
-<section id="read-the-earthmover-catalog-with-python">
-<h2>Read the Earthmover Catalog with Python<a class="headerlink" href="#read-the-earthmover-catalog-with-python" title="Link to this heading">#</a></h2>
-<p>Each of the data sets which make up the CEFI model output collection is represented in the Earthmover catalog as an <a class="reference external" href="https://icechunk.io/en/stable/">Icechunk repository</a>. As such, you can use the <a class="reference external" href="https://icechunk.io/en/stable/reference/">Icechunk Python API</a> to scan the catalog with your own Python code. Once you discover a data set of interest with you code, you can read the data itself using xarray (or zarr). This chunk of code runs through the entire data collection and finds all the data variables with ‘temp’ in their name or long_name attribute. It only takes a few seconds to run.</p>
+<section id="option-2-arraylake-and-icechunk">
+<span id="sec-dataaacess-arraylake"></span><h2>Option 2: arraylake and icechunk<a class="headerlink" href="#option-2-arraylake-and-icechunk" title="Link to this heading">#</a></h2>
+<p><strong>Advantages</strong></p>
+<ul class="simple">
+<li><p>Most performant option for reading large datasets quickly</p></li>
+<li><p>When paired with <code class="docutils literal notranslate"><span class="pre">xarray</span></code>, provides numerous tools to quickly and efficiently manipulate multidimensional model data</p></li>
+</ul>
+<p><strong>Disadvantages</strong></p>
+<ul class="simple">
+<li><p>python-specific</p></li>
+<li><p>requires installation of the <code class="docutils literal notranslate"><span class="pre">arraylake</span></code> module</p></li>
+</ul>
+<p>The second option for accessing the dataset is to use the python-based arraylake library.  This can be paired with either the <code class="docutils literal notranslate"><span class="pre">zarr</span></code> or <code class="docutils literal notranslate"><span class="pre">xarray</span></code> python libraries.  For most people, we recommend using <a class="reference external" href="https://docs.xarray.dev/en/stable/user-guide/index.html">xarray</a> due to its  many <a class="reference external" href="https://docs.xarray.dev/en/stable/user-guide/computation.html">high level features for Earth science data analysis</a>.</p>
+<p>Following the web catalog instructions from the previous section and choosing Python from the “Access Data” button will show you code snippets that will allow you to access the data using either zarr or xarray from a python script.</p>
+<p><img alt="Python code snippets" src="../../../_images/python_snippet.png" /></p>
+<p>Note that the dataset name associated with the simulation region and experiment type indicates the specific data repository to access, while the spatial and temporal grid determine which group in that repository to access.  See <a class="reference internal" href="../../dataset_description/file_folder_structure.html#sec-dataset-filefolder"><span class="std std-ref">Dataset folder and file structure</span></a> for more information on this naming scheme.  The systematic naming should aid in developing scripts that query data across different regions, experiments, and spatiotemporal configurations.</p>
+<p>Each of the data sets that make up the CEFI model output collection is represented in the Earthmover catalog as an <a class="reference external" href="https://icechunk.io/en/stable/">Icechunk repository</a>. As such, advanced users can use the <a class="reference external" href="https://icechunk.io/en/stable/reference/">Icechunk Python API</a> to scan the catalog with your own Python code. Once you discover a data set of interest with you code, you can read the data itself using xarray (or zarr). For example, this chunk of code runs through the entire data collection and finds all the data variables with ‘temp’ in their name or long_name attribute. It only takes a few seconds to run.</p>
+<!-- ## Python
+
+Choosing the Python will show you code snippets that will allow you to access the data using either zarr or xarray. For most people, [xarray](https://docs.xarray.dev/en/stable/user-guide/index.html) is the best option. It has many [high level features for Earth science data analysis](https://docs.xarray.dev/en/stable/user-guide/computation.html).
+
+![Python code snippets](../../../images/python_snippet.png) -->
+<!-- 
+## OPeNDAP
+
+Right now the best option for R access is OPeNDAP. Earthmover and the community are developing solutions for R access using the ArrayLake interface as is the standard for Python. Until those solutions are available, OPeNDAP is the best option. On the OPeNDAP data access page pay particular attention to the section showing how to read the data set in R.
+
+![OPeNDAP code snippets](../../../images/opendap_snippets.png)
+
+N.B. the OPeNDAP service is set to scale to 0 when not in use. In other words, if no requests are made for a period of time, the service will shut down. The service will automatically restart when a request is made, but there may be a small delay while it starts up. Once it has restarted all subsequent requests will begin returning data almost immediately. -->
+<!-- ## Read the Earthmover Catalog with Python
+
+Each of the data sets which make up the CEFI model output collection is represented in the Earthmover catalog as an [Icechunk repository](https://icechunk.io/en/stable/). As such, you can use the [Icechunk Python API](https://icechunk.io/en/stable/reference/) to scan the catalog with your own Python code. Once you discover a data set of interest with you code, you can read the data itself using xarray (or zarr). This chunk of code runs through the entire data collection and finds all the data variables with 'temp' in their name or long_name attribute. It only takes a few seconds to run. -->
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">arraylake</span><span class="w"> </span><span class="kn">import</span> <span class="n">Client</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">dotenv</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_dotenv</span>
@@ -501,14 +423,14 @@
 
 <span class="c1"># Set the organization to search</span>
 
-<span class="n">org</span> <span class="o">=</span> <span class="s2">"NOAA-CEFI"</span>
+<span class="n">org</span> <span class="o">=</span> <span class="s2">&quot;NOAA-CEFI&quot;</span>
 
 <span class="c1"># N.B. I am logging into the catalog while it is still private. When it is public, the login code </span>
 <span class="c1"># will look a bit different.</span>
 <span class="c1">#</span>
 <span class="c1"># Load environment variables from the .env file</span>
 <span class="n">load_dotenv</span><span class="p">()</span>
-<span class="n">ARRAYLAKE_TOKEN</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">getenv</span><span class="p">(</span><span class="s2">"ARRAYLAKE_TOKEN"</span><span class="p">)</span>
+<span class="n">ARRAYLAKE_TOKEN</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">getenv</span><span class="p">(</span><span class="s2">&quot;ARRAYLAKE_TOKEN&quot;</span><span class="p">)</span>
 <span class="n">client</span> <span class="o">=</span> <span class="n">Client</span><span class="p">(</span><span class="n">token</span><span class="o">=</span><span class="n">ARRAYLAKE_TOKEN</span><span class="p">)</span>
 
 
@@ -517,11 +439,11 @@
 
 <span class="k">for</span> <span class="n">repo</span> <span class="ow">in</span> <span class="n">repos</span><span class="p">:</span>
 
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">📦 Processing Repository: </span><span class="si">{</span><span class="n">repo</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">📦 Processing Repository: </span><span class="si">{</span><span class="n">repo</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
     <span class="k">try</span><span class="p">:</span>
-        <span class="n">repo_obj</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">get_repo</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">org</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">repo</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-        <span class="n">session</span> <span class="o">=</span> <span class="n">repo_obj</span><span class="o">.</span><span class="n">readonly_session</span><span class="p">(</span><span class="n">branch</span><span class="o">=</span><span class="s2">"main"</span><span class="p">)</span>
-        <span class="n">root_group</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open_group</span><span class="p">(</span><span class="n">session</span><span class="o">.</span><span class="n">store</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"r"</span><span class="p">)</span>
+        <span class="n">repo_obj</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">get_repo</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">org</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">repo</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="n">session</span> <span class="o">=</span> <span class="n">repo_obj</span><span class="o">.</span><span class="n">readonly_session</span><span class="p">(</span><span class="n">branch</span><span class="o">=</span><span class="s2">&quot;main&quot;</span><span class="p">)</span>
+        <span class="n">root_group</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open_group</span><span class="p">(</span><span class="n">session</span><span class="o">.</span><span class="n">store</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;r&quot;</span><span class="p">)</span>
         <span class="n">root_attrs</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">root_group</span><span class="o">.</span><span class="n">attrs</span><span class="p">)</span>
 
         <span class="c1"># Discover all unique groups containing arrays</span>
@@ -532,23 +454,23 @@
                 <span class="n">groups_with_arrays</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">parent_group</span><span class="p">)</span>
 
         <span class="k">for</span> <span class="n">group_path</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">groups_with_arrays</span><span class="p">):</span>
-            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   📂 Processing group: </span><span class="si">{</span><span class="n">group_path</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;   📂 Processing group: </span><span class="si">{</span><span class="n">group_path</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
             <span class="n">group_arg</span> <span class="o">=</span> <span class="n">group_path</span> <span class="k">if</span> <span class="n">group_path</span> <span class="k">else</span> <span class="kc">None</span>
             <span class="k">try</span><span class="p">:</span>
                 <span class="n">ds</span> <span class="o">=</span> <span class="n">xr</span><span class="o">.</span><span class="n">open_zarr</span><span class="p">(</span><span class="n">session</span><span class="o">.</span><span class="n">store</span><span class="p">,</span> <span class="n">group</span><span class="o">=</span><span class="n">group_arg</span><span class="p">)</span>
                 <span class="k">for</span> <span class="n">var</span> <span class="ow">in</span> <span class="n">ds</span><span class="o">.</span><span class="n">data_vars</span><span class="p">:</span>
                     <span class="n">long_name</span> <span class="o">=</span> <span class="kc">None</span>
-                    <span class="k">if</span> <span class="s1">'long_name'</span> <span class="ow">in</span> <span class="n">ds</span><span class="p">[</span><span class="n">var</span><span class="p">]</span><span class="o">.</span><span class="n">attrs</span><span class="p">:</span>
-                        <span class="n">long_name</span> <span class="o">=</span> <span class="n">ds</span><span class="p">[</span><span class="n">var</span><span class="p">]</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s1">'long_name'</span><span class="p">]</span>
-                    <span class="k">if</span> <span class="s1">'temp'</span> <span class="ow">in</span> <span class="n">var</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
-                        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"        🎉 Found a variable called </span><span class="si">{</span><span class="n">var</span><span class="si">}{</span><span class="sa">f</span><span class="s1">' with long_name = </span><span class="si">{</span><span class="n">long_name</span><span class="si">}</span><span class="s1">'</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">long_name</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">''</span><span class="si">}</span><span class="s2">."</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="s1">&#39;long_name&#39;</span> <span class="ow">in</span> <span class="n">ds</span><span class="p">[</span><span class="n">var</span><span class="p">]</span><span class="o">.</span><span class="n">attrs</span><span class="p">:</span>
+                        <span class="n">long_name</span> <span class="o">=</span> <span class="n">ds</span><span class="p">[</span><span class="n">var</span><span class="p">]</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s1">&#39;long_name&#39;</span><span class="p">]</span>
+                    <span class="k">if</span> <span class="s1">&#39;temp&#39;</span> <span class="ow">in</span> <span class="n">var</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+                        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;        🎉 Found a variable called </span><span class="si">{</span><span class="n">var</span><span class="si">}{</span><span class="sa">f</span><span class="s1">&#39; with long_name = </span><span class="si">{</span><span class="n">long_name</span><span class="si">}</span><span class="s1">&#39;</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">long_name</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">&#39;&#39;</span><span class="si">}</span><span class="s2">.&quot;</span><span class="p">)</span>
                     <span class="k">else</span><span class="p">:</span>
-                        <span class="k">if</span> <span class="n">long_name</span> <span class="ow">and</span> <span class="s1">'temp'</span> <span class="ow">in</span> <span class="n">ds</span><span class="p">[</span><span class="n">var</span><span class="p">]</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s1">'long_name'</span><span class="p">]</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
-                            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"        🎉 Found a variable called </span><span class="si">{</span><span class="n">var</span><span class="si">}</span><span class="s2"> with long_name = </span><span class="si">{</span><span class="n">long_name</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+                        <span class="k">if</span> <span class="n">long_name</span> <span class="ow">and</span> <span class="s1">&#39;temp&#39;</span> <span class="ow">in</span> <span class="n">ds</span><span class="p">[</span><span class="n">var</span><span class="p">]</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s1">&#39;long_name&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+                            <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;        🎉 Found a variable called </span><span class="si">{</span><span class="n">var</span><span class="si">}</span><span class="s2"> with long_name = </span><span class="si">{</span><span class="n">long_name</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
             <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
-                <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'        ❌ Failed to open </span><span class="si">{</span><span class="n">group_arg</span><span class="si">}</span><span class="s1"> because of </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+                <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;        ❌ Failed to open </span><span class="si">{</span><span class="n">group_arg</span><span class="si">}</span><span class="s1"> because of </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
     <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'❌ Failed to read </span><span class="si">{</span><span class="n">repo</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s1"> because of </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">&#39;❌ Failed to read </span><span class="si">{</span><span class="n">repo</span><span class="o">.</span><span class="n">name</span><span class="si">}</span><span class="s1"> because of </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s1">&#39;</span><span class="p">)</span>
 
 </pre></div>
 </div>
@@ -591,15 +513,15 @@
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Finding the Data You Want</p>
+        <p class="prev-next-title">Interactive data availability matrix</p>
       </div>
     </a>
     <a class="right-next"
-       href="python_get_cefi.html"
+       href="legacy_access_methods.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Accessing CEFI data with Python (Regridded)</p>
+        <p class="prev-next-title">Legacy Access Methods</p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -610,20 +532,17 @@
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
-                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item"><div
-    id="pst-page-navigation-heading-2"
-    class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#python">Python</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#opendap">OPeNDAP</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#read-the-earthmover-catalog-with-python">Read the Earthmover Catalog with Python</a></li>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#option-1-web-catalog-and-opendap">Option 1: Web catalog and OPeNDAP</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#option-2-arraylake-and-icechunk">Option 2: arraylake and icechunk</a></li>
 </ul>
   </nav></div>
 
@@ -654,9 +573,6 @@ By NOAA CEFI data portal team
   
   <div class="footer-item">
     
-<div class="extra_footer">
-  <a href="mailto:chia-wei.hsu@noaa.gov">Contact Us</a> <br>
-</div>
   </div>
   
 </div>
@@ -668,8 +584,8 @@ By NOAA CEFI data portal team
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
-<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+  <script src="../../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
 
   <footer class="bd-footer">
   </footer>
